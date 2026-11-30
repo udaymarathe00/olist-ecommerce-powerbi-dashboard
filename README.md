@@ -103,12 +103,12 @@ Every page has slicers at the top and navigation buttons in the top right.
 ```
 .
 ├── README.md
-├── report/        Power BI file (.pbix)
+├── reports/       Dashboard PDF and Power BI file (.pbix)
 ├── data/          Olist CSV files (if size allows)
 └── screenshots/   Dashboard page images
 ```
 
-To open the report, download the `.pbix` file from the `report` folder and open it in **Power BI Desktop**.
+To open the report, download the `.pbix` file from the `reports` folder and open it in **Power BI Desktop**. A PDF copy of all 4 pages is in [reports/Olist_Ecommerce_Dashboard.pdf](reports/Olist_Ecommerce_Dashboard.pdf).
 
 ---
 
