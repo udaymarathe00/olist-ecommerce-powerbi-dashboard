@@ -104,7 +104,7 @@ Every page has slicers at the top and navigation buttons in the top right.
 .
 ├── README.md
 ├── reports/       Dashboard PDF and Power BI file (.pbix)
-├── data/          Olist CSV files (if size allows)
+├── data/          Olist CSV files (8 tables)
 └── screenshots/   Dashboard page images
 ```
 
